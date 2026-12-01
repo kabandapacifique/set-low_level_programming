@@ -26,5 +26,8 @@ This project covers recursion in C: functions that call themselves.
 5. **Your subconscious is looking for the dreamer**: a function that
    returns the natural square root of a number, using recursion.
 
+6. **Inception. Is it possible?**: a function that returns 1 if the
+   input integer is a prime number, otherwise 0, using recursion.
+
 ## Author
 Pacifique Kabanda
