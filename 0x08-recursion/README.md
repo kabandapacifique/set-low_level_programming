@@ -12,5 +12,9 @@ This project covers recursion in C: functions that call themselves.
    together**: a function that prints a string in reverse, using
    recursion.
 
+2. **Dreams feel real while we're in them. It's only when we wake up
+   that we realize something was actually strange**: a function that
+   returns the length of a string, using recursion.
+
 ## Author
 Pacifique Kabanda
