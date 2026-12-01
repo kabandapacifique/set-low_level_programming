@@ -19,5 +19,9 @@ This project covers recursion in C: functions that call themselves.
 3. **You mustn't be afraid to dream a little bigger, darling**: a
    function that returns the factorial of a number, using recursion.
 
+4. **Once an idea has taken hold of the brain it's almost impossible to
+   eradicate**: a function that returns the value of `x` raised to the
+   power of `y`, using recursion.
+
 ## Author
 Pacifique Kabanda
