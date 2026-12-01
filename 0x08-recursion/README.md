@@ -23,5 +23,8 @@ This project covers recursion in C: functions that call themselves.
    eradicate**: a function that returns the value of `x` raised to the
    power of `y`, using recursion.
 
+5. **Your subconscious is looking for the dreamer**: a function that
+   returns the natural square root of a number, using recursion.
+
 ## Author
 Pacifique Kabanda
