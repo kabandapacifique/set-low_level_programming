@@ -16,5 +16,8 @@ This project covers recursion in C: functions that call themselves.
    that we realize something was actually strange**: a function that
    returns the length of a string, using recursion.
 
+3. **You mustn't be afraid to dream a little bigger, darling**: a
+   function that returns the factorial of a number, using recursion.
+
 ## Author
 Pacifique Kabanda
