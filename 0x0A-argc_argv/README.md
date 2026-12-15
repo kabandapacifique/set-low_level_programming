@@ -14,5 +14,9 @@ This project covers command-line arguments in C: `argc` and `argv`.
    with the average voter**: a program that prints all the arguments it
    receives, one per line.
 
+3. **Neither irony nor sarcasm is argument**: a program that multiplies
+   two numbers given as arguments, or prints `Error` if it does not
+   receive exactly two.
+
 ## Author
 Pacifique Kabanda
