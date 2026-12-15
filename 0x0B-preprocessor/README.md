@@ -14,5 +14,8 @@ related features.
 2. **File name**: a program that prints the name of the file it was
    compiled from, using the `__FILE__` macro.
 
+3. **Function-like macro**: a header file that defines a function-like
+   macro `ABS(x)` computing the absolute value of a number.
+
 ## Author
 Pacifique Kabanda
