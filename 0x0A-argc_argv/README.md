@@ -10,5 +10,9 @@ This project covers command-line arguments in C: `argc` and `argv`.
 1. **Silence is argument carried out by other means**: a program that
    prints the number of arguments passed into it.
 
+2. **The best argument against democracy is a five-minute conversation
+   with the average voter**: a program that prints all the arguments it
+   receives, one per line.
+
 ## Author
 Pacifique Kabanda
