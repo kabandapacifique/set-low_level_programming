@@ -18,5 +18,8 @@ This project covers command-line arguments in C: `argc` and `argv`.
    two numbers given as arguments, or prints `Error` if it does not
    receive exactly two.
 
+4. **To infinity and beyond**: a program that adds positive numbers
+   given as arguments, or prints `Error` if one contains a non-digit.
+
 ## Author
 Pacifique Kabanda
