@@ -17,5 +17,8 @@ related features.
 3. **Function-like macro**: a header file that defines a function-like
    macro `ABS(x)` computing the absolute value of a number.
 
+4. **SUM**: a header file that defines a function-like macro `SUM(x, y)`
+   computing the sum of the numbers `x` and `y`.
+
 ## Author
 Pacifique Kabanda
